@@ -6,7 +6,7 @@ A privacy-focused web application that allows users to **hide secret text messag
 
 ## 🌐 Live Demo
 
-🔗 [Try it Now](https://image-stegnography.netlify.app/)
+🔗 [Try it Now]([https://image-stegnography.netlify.app/](https://imaginative-monstera-a5ecff.netlify.app/))
 
 ---
 
